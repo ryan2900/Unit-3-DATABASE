@@ -4,9 +4,11 @@ Lesson 3.1 STARTER CODE
 """
 from flask import Flask, render_template, request, redirect, url_for, flash
 from sample_movies import movies
+from models import db, Movie  
 
 app = Flask(__name__)
 app.config['SECRET_KEY'] = 'dev-secret-key-change-in-production'
+
 
 # ============================
 # ROUTES
